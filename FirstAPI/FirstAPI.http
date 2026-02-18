@@ -1,0 +1,11 @@
+@baseUrl = http://localhost:5011
+
+GET {{baseUrl}}/weatherforecast/
+Accept: application/json
+
+###
+GET {{baseUrl}}/api/books
+
+
+###
+GET {{baseUrl}}/api/books/BK003
